@@ -1,0 +1,46 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Python Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Data, Databases & Raw Documents
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+*.epub
+*.pdf
+
+# Audio, Video & Binary Media
+*.mp3
+*.mp4
+*.wav
+*.vtt
+*.srt
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+
+# Local Data, Copyrighted Corpus & Workspace State
+01_raw/
+02_vault/
+05_assets/
+.obsidian/
+.vscode/
+.DS_Store
+Thumbs.db
